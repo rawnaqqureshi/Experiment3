@@ -7,6 +7,7 @@ document.getElementById("regform").addEventListener("submit", function (event) {
     let course = document.getElementById("course").value;
     let gender ="";
     let g=document.getElementsByName("gender");
+    const pattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
     for(let i=0;i<g.length;i++)
         if(g[i].checked)
             gender=g[i].value;
@@ -17,6 +18,10 @@ document.getElementById("regform").addEventListener("submit", function (event) {
     if (email === "") {
         alert("Please enter your email");
         return;
+    }
+    if(!(pattern.test(email)) {
+	alert("Please enter correct email");
+	return;
     }
     if (number === "") {
         alert("Please enter your mobile number");
