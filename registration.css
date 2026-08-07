@@ -6,6 +6,7 @@ body {
     background-color:#ffffff;
     width:420px;
     padding:30px;
+    border: 1px solid blue;
 }
 h2 {
     text-align:center;
@@ -15,4 +16,9 @@ h2 {
     background-color: rgb(48, 48, 148);
     color:white;
     padding: 5px;
+}
+
+#result {
+	    background-color: beige;
+	    padding: 5px;
 }
