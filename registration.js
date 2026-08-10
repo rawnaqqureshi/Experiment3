@@ -7,7 +7,7 @@ document.getElementById("regform").addEventListener("submit", function (event) {
     let course = document.getElementById("course").value;
     let gender ="";
     let g=document.getElementsByName("gender");
-    const pattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    const pattern = /\S+@\S+\.\S+/;
     for(let i=0;i<g.length;i++)
         if(g[i].checked)
             gender=g[i].value;
